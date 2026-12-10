@@ -1,7 +1,7 @@
 {
   "dealership": "Regency Chrysler",
-  "generated_at": "2026-11-18T21:46:11",
-  "vehicle_count": 108,
+  "generated_at": "2026-12-10T15:22:51",
+  "vehicle_count": 121,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -543,6 +543,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Jeep Compass North  -  Remote Start",
+      "vin": "3C4NJDBN4TT261609",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/6d56858b1fa0.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "new",
+      "price": 42185.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Jeep Gladiator Sport S  - Aluminum Wheels",
       "vin": "1C6PJTAG7TL174473",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/09a08af2fb32.html",
@@ -638,7 +649,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 59365.0,
+      "price": 57365.0,
       "price_currency": "CAD"
     },
     {
@@ -649,7 +660,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 65160.0,
+      "price": 63160.0,
       "price_currency": "CAD"
     },
     {
@@ -660,7 +671,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 74555.0,
+      "price": 72555.0,
       "price_currency": "CAD"
     },
     {
@@ -671,18 +682,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 72660.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Sport  - Tow Hooks -  Wi-Fi Hotspot",
-      "vin": "1C4PJXAG7TW332163",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/58eda6b230e7.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 44185.0,
+      "price": 70660.0,
       "price_currency": "CAD"
     },
     {
@@ -728,17 +728,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Rebel  -  Navigation -  Apple CarPlay - $583 B/W",
-      "vin": "1C6SRFLP8TN170521",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/b5d219070a06.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 85560.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Sport  - Navigation -  Apple CarPlay - $607 B/W",
       "vin": "1C6SRFTP9TN311936",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/fc9dabf617fc.html",
@@ -746,7 +735,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 87450.0,
+      "price": 88950.0,
       "price_currency": "CAD"
     },
     {
@@ -827,17 +816,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Rebel  -  Navigation -  Apple CarPlay - $607 B/W",
-      "vin": "1C6SRFLT1TN439410",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/5286532dcdb6.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 86565.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 Rebel  -  Navigation -  Apple CarPlay - $619 B/W",
       "vin": "1C6SRFLT5TN426496",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/ae793d4d1353.html",
@@ -868,17 +846,6 @@
       "model": "1500",
       "condition": "new",
       "price": 81270.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Rebel  -  Navigation -  Apple CarPlay",
-      "vin": "3C6SRFLP6T4220536",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/54ec841c487c.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 81170.0,
       "price_currency": "CAD"
     },
     {
@@ -937,17 +904,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500 Laramie  - Navigation -  Heated Seats",
-      "vin": "3C63R3EL8TG346246",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/276aca7ca452.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 106115.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chrysler Pacifica Select",
       "vin": "2C4RC1BG5VR618782",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/46d066cef66d.html",
@@ -970,7 +926,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Dodge Durango GT HEMI Plus",
+      "name": "2027 Dodge Durango GT HEMI",
       "vin": "1C4SDJCT8VC578006",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/0df1839a1148.html",
       "year": 2027,
@@ -978,6 +934,28 @@
       "model": "Durango",
       "condition": "new",
       "price": 78230.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Dodge Durango GT HEMI Plus",
+      "vin": "1C4SDJCT0VC610656",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/e5ecdbe5b726.html",
+      "year": 2027,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "new",
+      "price": 77325.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Dodge Durango GT HEMI Plus",
+      "vin": "1C4SDJCT9VC610655",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/25ed8cf1a296.html",
+      "year": 2027,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "new",
+      "price": 77325.0,
       "price_currency": "CAD"
     },
     {
@@ -1003,7 +981,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Jeep Compass North",
+      "name": "2027 Jeep Compass North  -  Heated Seats -  Remote Start",
       "vin": "3C4NJDBN9VT554876",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/439403e03017.html",
       "year": 2027,
@@ -1011,6 +989,17 @@
       "model": "Compass",
       "condition": "new",
       "price": 48035.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Jeep Grand Cherokee Laredo X",
+      "vin": "1C4RJHAG4VC610388",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/cbee157c4577.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "new",
+      "price": 71485.0,
       "price_currency": "CAD"
     },
     {
@@ -1113,6 +1102,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "3C6SRFFP7V4531620",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/bf1c6b2304ae.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 74120.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "3C6SRFFP0V4531619",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/18666bd7a09a.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 74220.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "3C6SRFFP9V4531621",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/cc0cff844251.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 74815.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Express",
+      "vin": "1C6RRFCGXVN651968",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/8ec16a58ae9d.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 65045.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "3C6SRFFP4V4532448",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/e5170e2b2e73.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 74815.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "1C6SRFMP8VN655159",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/344ff07b7c46.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 81005.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Express",
+      "vin": "1C6RRFCG0VN651932",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/e1a1f7d51e3e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 65690.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500 Big Horn",
+      "vin": "1C6SRFMP4VN655160",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/1e05ff220817.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 80905.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 RAM 3500 Tradesman",
       "vin": "3C63RRGL9VG378559",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/e2ca39ecf65a.html",
@@ -1165,6 +1242,72 @@
       "model": "3500",
       "condition": "new",
       "price": 101810.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Big Horn",
+      "vin": "3C63R3HL4VG437366",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/1a6e6c47eb4c.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 103145.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Laramie",
+      "vin": "3C63R3JL8VG437509",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/4b121bdf4b3e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 117750.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Big Horn",
+      "vin": "3C63R3HL0VG437364",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/bcbd5a28c46b.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 103205.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Tradesman",
+      "vin": "3C63R3GL4VG437367",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/ffcb392a976e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 97200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Laramie",
+      "vin": "3C63R3EL6VG438832",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/342fb80f901a.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 115855.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 3500 Tradesman",
+      "vin": "3C63R3CL3VG440105",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/new/3417b7b10db6.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 94055.0,
       "price_currency": "CAD"
     }
   ]
