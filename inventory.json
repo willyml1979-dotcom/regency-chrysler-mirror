@@ -1,19 +1,10 @@
 {
   "dealership": "Regency Chrysler",
-  "generated_at": "2026-12-10T15:22:51",
-  "vehicle_count": 121,
+  "generated_at": "2026-12-10T18:50:29",
+  "vehicle_count": 118,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2011 Toyota Sienna SE  - Sunroof -  Bluetooth",
-      "vin": "5TDXK3DC3BS070297",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/99866486f67f.html",
-      "year": 2011,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "used"
-    },
     {
       "name": "2015 Dodge Journey CVP/SE Plus  -",
       "vin": "3C4PDCABXFT603845",
@@ -55,17 +46,6 @@
       "condition": "used"
     },
     {
-      "name": "2018 Hyundai Tucson SE  -  - Leather Seats",
-      "vin": "KM8J3CA20JU798423",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/7316f226ae6b.html",
-      "year": 2018,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 21990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Jeep Grand Cherokee Limited  - Leather Seats",
       "vin": "1C4RJFBG7JC398180",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/a0fc14e844a0.html",
@@ -97,13 +77,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Nissan Kicks",
+      "name": "2019 Nissan Kicks ",
       "vin": "3N1CP5CU5KL560769",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/a001a10d965d.html",
       "year": 2019,
       "make": "Nissan",
       "model": "Kicks",
-      "condition": "used"
+      "condition": "used",
+      "price": 13990.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2019 RAM 1500 Big Horn  - Aluminum Wheels -  Chrome Accents",
@@ -115,21 +97,41 @@
       "condition": "used"
     },
     {
+      "name": "2019 RAM 2500 Big Horn  - Tow Hitch -  Rear Camera",
+      "vin": "3C6UR5DL6KG518127",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/887015d94f28.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "2500",
+      "condition": "used"
+    },
+    {
+      "name": "2021 Jeep Grand Cherokee Laredo  - Leather Seats",
+      "vin": "1C4RJFAG6MC707417",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/e79cac345404.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used"
+    },
+    {
+      "name": "2021 Jeep Grand Cherokee Limited  - Leather Seats",
+      "vin": "1C4RJFBGXMC748938",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/1bd7217ef2e2.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 34900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 RAM 1500 Laramie  - Leather Seats -  Cooled Seats",
       "vin": "1C6SRFJT4MN683962",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/58870ec4b36a.html",
       "year": 2021,
       "make": "RAM",
       "model": "1500",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Chrysler Pacifica Touring  Touring",
-      "vin": "2C4RC3FG1NR113070",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/b4917f2ca3ef.html",
-      "year": 2022,
-      "make": "Chrysler",
-      "model": "Pacifica",
       "condition": "used"
     },
     {
@@ -141,17 +143,6 @@
       "model": "1500 Classic",
       "condition": "used",
       "price": 36900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 1500 Big Horn  - Aluminum Wheels -  Fog Lamps",
-      "vin": "1C6SRFFT3NN117205",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/4108b2bf0342.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 43788.0,
       "price_currency": "CAD"
     },
     {
@@ -183,26 +174,6 @@
       "model": "1500",
       "condition": "used",
       "price": 44900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 1500 Big Horn  - Aluminum Wheels -  Fog Lamps",
-      "vin": "1C6SRFFT5NN476393",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/97fb5d725ccd.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee 4xe Base  - Hybrid -  Heated Seats",
-      "vin": "1C4RJYB67PC600611",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/4a1068c450d4.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 49988.0,
       "price_currency": "CAD"
     },
     {
@@ -239,12 +210,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Dodge Hornet R/T PHEV  R/T",
+      "name": "2024 Dodge Hornet PHEV R/T PHEV  R/T",
       "vin": "ZACPDFCWXR3A22060",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/b9fe7bee1645.html",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/cd3618739786.html",
       "year": 2024,
       "make": "Dodge",
-      "model": "Hornet",
+      "model": "Hornet PHEV",
       "condition": "used",
       "price": 35490.0,
       "price_currency": "CAD"
@@ -257,7 +228,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 30990.0,
+      "price": 29990.0,
       "price_currency": "CAD"
     },
     {
@@ -290,7 +261,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 54998.0,
+      "price": 49900.0,
       "price_currency": "CAD"
     },
     {
@@ -323,7 +294,7 @@
       "make": "Nissan",
       "model": "Murano",
       "condition": "used",
-      "price": 38998.0,
+      "price": 37998.0,
       "price_currency": "CAD"
     },
     {
@@ -334,7 +305,7 @@
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 48990.0,
+      "price": 46990.0,
       "price_currency": "CAD"
     },
     {
@@ -422,15 +393,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Dodge Durango GT HEMI V8",
+      "vin": "1C4SDJCT6TC180144",
+      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/4e5171eafd4a.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Durango",
+      "condition": "used",
+      "price": 54900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Jeep Compass Sport  -  - Back Up Camera",
       "vin": "3C4NJDAN3TT156450",
       "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/68ac9464b8c3.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
-      "condition": "used",
-      "price": 31990.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
       "name": "2026 Jeep Cherokee Limited  - Heated Seats -  Remote Start",
@@ -704,17 +684,6 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used"
-    },
-    {
-      "name": "2026 RAM 3500 Big Horn  - Power Mirrors -  ParkSense",
-      "vin": "3C63R3HL5TG216310",
-      "url": "https://willyml1979-dotcom.github.io/regency-chrysler-mirror/used/e3e3f9f87b4a.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 74900.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2026 RAM 3500 Big Horn  - Power Mirrors -  ParkSense",
